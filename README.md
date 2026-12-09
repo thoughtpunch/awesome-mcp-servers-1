@@ -457,6 +457,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Tools that integrate with Internet of Things connectivity.
 
 - <img src="https://avatars.githubusercontent.com/u/66228869?s=200&v=4" height="14"/> [Coreflux MQTT](https://github.com/CorefluxCommunity/CorefluxMCPServer) - MCP server for the Coreflux MQTT broker, enabling AI agents to transfom the broker into a automation hub and interact with IoT devices and messaging systems through the MQTT protocol. 
+- ☀️ [Solar Monitor](https://github.com/thoughtpunch/solar-monitor) - Universal home solar & battery monitoring MCP server (20 tools, 6 resources, 6 prompts) supporting Sol-Ark, Enphase, SolarEdge, Tesla Powerwall, Fronius, SunSpec/Modbus TCP, Home Assistant, and MQTT/SolarAssistant with overnight depletion forecasting, EV surplus advising, TOU planning, and dry-run-first safety controls.
 
 <br />
 
